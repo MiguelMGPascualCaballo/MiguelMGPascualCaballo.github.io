@@ -43,7 +43,14 @@
 }
 
 * { box-sizing: border-box; }
-html { text-size-adjust: 100%; }
+html {
+  text-size-adjust: 100%;
+  scrollbar-gutter: stable;
+}
+
+@supports not (scrollbar-gutter: stable) {
+  html { overflow-y: scroll; }
+}
 
 body {
   margin: 0;
